@@ -15,13 +15,14 @@ function DocumentLink({ title, href, label, metadata }: { title: string; href: s
   );
 }
 
-export default function AboutDisclosure({ lang }: { lang: Lang }) {
+export default function AboutDisclosure({ lang, companyTitle }: { lang: Lang; companyTitle: string }) {
   const t = getAboutDisclosure(lang);
   return (
     <section className="about-legal about-disclosure" id="about-disclosure" aria-labelledby="about-disclosure-title">
       <h2 className="about-legal__title" id="about-disclosure-title">{t.title}</h2>
       <nav className="about-disclosure__nav" aria-label={t.title}>
         {[
+          ["#about-legal", companyTitle],
           ["#about-documents", t.documents],
           ["#about-commission", t.commission],
           ["#about-consulting", t.consultingTitle],
