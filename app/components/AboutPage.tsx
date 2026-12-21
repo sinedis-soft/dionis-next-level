@@ -6,6 +6,8 @@ import type { HomeDictionary } from "@/dictionaries/home";
 import type { Lang } from "@/dictionaries/header";
 
 import ContactSection from "@/components/ContactSection";
+import AboutDisclosure from "@/components/AboutDisclosure";
+import { getAboutDisclosure } from "@/dictionaries/aboutDisclosure";
 
 type Props = {
   lang: Lang;
@@ -113,8 +115,8 @@ export default function AboutPage({ t, lang, contact, agreement }: Props) {
                 <a href="#about-contact" className="btn btn-primary about-hero__button" role="button">
                   {contact.sectionTitle}
                 </a>
-                <a href="#about-legal" className="btn btn-ghost about-hero__button" role="button">
-                  {primaryFeature?.title ?? t.legal.orgTitle}
+                <a href="#about-disclosure" className="btn btn-ghost about-hero__button">
+                  {getAboutDisclosure(lang).title}
                 </a>
               </div>
             </div>
@@ -156,6 +158,8 @@ export default function AboutPage({ t, lang, contact, agreement }: Props) {
               </div>
             ))}
           </div>
+
+          <AboutDisclosure lang={lang} />
 
           <section id="about-legal" className="about-legal" aria-labelledby="about-legal-title">
             <div className="about-legal__head">
