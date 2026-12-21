@@ -6,6 +6,8 @@ type Disclosure = {
   license: string;
   financialTitle: string;
   financial: string;
+  financialYear: string;
+  auditReport: string;
   view: string;
   consolidatedTitle: string;
   consolidated: string;
@@ -40,10 +42,12 @@ const ru: Disclosure = {
   documents: "Лицензия и официальные документы",
   license: "Лицензия страхового брокера № 2.3.2 от 05.09.2023",
   financialTitle: "Годовая финансовая отчётность, подтверждённая аудиторской организацией",
-  financial: "Финансовая отчётность и аудиторское заключение за {year} год",
-  view: "Открыть PDF",
-  consolidatedTitle: "Консолидированная финансовая отчётность",
-  consolidated: "ТОО «Страховой брокер Дионис» не имеет дочерних организаций и не входит в состав группы компаний. Консолидированная финансовая отчётность не составляется.",
+  financial: "Годовая финансовая отчётность, подтверждённая аудиторской организацией, за {year} год",
+  financialYear: "{year} год",
+  auditReport: "Аудиторский отчёт",
+  view: "Просмотреть",
+  consolidatedTitle: "Консолидированная отчётность",
+  consolidated: "Дочерних организаций нет, консолидированная отчётность не составляется.",
   commission: "Минимальные и максимальные размеры комиссионного вознаграждения",
   commissionIntro: "Приложение № 1 к Правилам осуществления деятельности страхового брокера ТОО «Страховой брокер Дионис». База расчёта процентного вознаграждения — начисленная страховая премия, если иное не установлено договором. При заключении договоров страхования вознаграждение уплачивается страхователем согласно пункту 7 статьи 17 Закона РК «О страховой деятельности» с учётом предусмотренных законом исключений.",
   columns: ["Вид страхования / форма вознаграждения", "Минимум", "Максимум"],
@@ -81,10 +85,12 @@ const kz: Disclosure = {
   documents: "Лицензия және ресми құжаттар",
   license: "Сақтандыру брокерінің 05.09.2023 жылғы № 2.3.2 лицензиясы",
   financialTitle: "Аудиторлық ұйым растаған жылдық қаржылық есептілік",
-  financial: "{year} жылға арналған қаржылық есептілік және аудиторлық қорытынды",
-  view: "PDF құжатын ашу",
-  consolidatedTitle: "Шоғырландырылған қаржылық есептілік",
-  consolidated: "«Дионис сақтандыру брокері» ЖШС-нің еншілес ұйымдары жоқ және серіктестік компаниялар тобына кірмейді. Шоғырландырылған қаржылық есептілік жасалмайды.",
+  financial: "{year} жылға арналған аудиторлық ұйым растаған жылдық қаржылық есептілік",
+  financialYear: "{year} жыл",
+  auditReport: "Аудиторлық есеп",
+  view: "Қарау",
+  consolidatedTitle: "Шоғырландырылған есептілік",
+  consolidated: "Еншілес ұйымдар жоқ, шоғырландырылған есептілік жасалмайды.",
   commission: "Комиссиялық сыйақының ең төменгі және ең жоғары мөлшерлері",
   commissionIntro: "«Дионис сақтандыру брокері» ЖШС сақтандыру брокерінің қызметін жүзеге асыру қағидаларына № 1 қосымша. Егер шартта өзгеше белгіленбесе, пайыздық сыйақыны есептеу базасы — есептелген сақтандыру сыйлықақысы. Сақтандыру шарттары жасалған кезде сыйақыны Қазақстан Республикасының «Сақтандыру қызметі туралы» Заңының 17-бабының 7-тармағына сәйкес заңда көзделген ерекшеліктерді ескере отырып, сақтанушы төлейді.",
   columns: ["Сақтандыру түрі / сыйақы нысаны", "Ең төменгі", "Ең жоғары"],
@@ -122,10 +128,12 @@ const en: Disclosure = {
   documents: "Licence and official documents",
   license: "Insurance broker licence No. 2.3.2 dated 05 September 2023",
   financialTitle: "Annual financial statements confirmed by an audit organisation",
-  financial: "Financial statements and independent auditor’s report for {year}",
-  view: "Open PDF",
+  financial: "Annual financial statements confirmed by an audit organisation for {year}",
+  financialYear: "{year}",
+  auditReport: "Auditor’s report",
+  view: "View",
   consolidatedTitle: "Consolidated financial statements",
-  consolidated: "Dionis Insurance Broker LLP has no subsidiaries and is not part of a group of companies. Consolidated financial statements are not prepared.",
+  consolidated: "There are no subsidiaries; consolidated financial statements are not prepared.",
   commission: "Minimum and maximum commission rates",
   commissionIntro: "Appendix No. 1 to the Rules for conducting insurance brokerage activities of Dionis Insurance Broker LLP. Percentage-based remuneration is calculated on the accrued insurance premium unless otherwise specified in the contract. For insurance contracts, remuneration is paid by the policyholder under Article 17(7) of the Law of Kazakhstan on Insurance Activities, subject to statutory exceptions.",
   columns: ["Insurance type / form of remuneration", "Minimum", "Maximum"],

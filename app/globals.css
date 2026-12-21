@@ -6081,6 +6081,7 @@ input.field:focus, select.field:focus, textarea.field:focus{
 .about-document:hover,.about-disclosure__nav a:hover{border-color:#b28b40;background:#f4f7fb}
 .about-document__format{justify-self:start;color:#143257;background:#e6edf7;padding:4px 10px;border-radius:6px;font-size:.8rem;font-weight:800}
 .about-document__title{font-weight:700;line-height:1.4}
+.about-document__metadata{display:flex;flex-wrap:wrap;gap:6px 12px;color:#526174;font-size:.85rem;line-height:1.4}
 .about-document__action{color:#28629c;text-decoration:underline;text-underline-offset:3px;font-size:.9rem}
 .about-disclosure__card{margin-top:14px}
 .about-document-grid .about-disclosure__card{margin-top:0}
@@ -6101,5 +6102,6 @@ input.field:focus, select.field:focus, textarea.field:focus{
   .about-document,.about-disclosure__card{background:#16233a}
   .about-document:hover,.about-disclosure__nav a:hover{background:#20314a}
   .about-document__format,.about-commission-table thead th{background:#253951;color:#dbe7f3}
+  .about-document__metadata{color:#b6c4d6}
   .about-document__action{color:#a7cef5}
 }

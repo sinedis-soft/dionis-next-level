@@ -4,11 +4,12 @@ import { getAboutDisclosure } from "@/dictionaries/aboutDisclosure";
 const documentsPath = "/documents";
 const years = [2025, 2024, 2023] as const;
 
-function DocumentLink({ title, href, label }: { title: string; href: string; label: string }) {
+function DocumentLink({ title, href, label, metadata }: { title: string; href: string; label: string; metadata?: string[] }) {
   return (
     <a className="about-document" href={href} target="_blank" rel="noopener noreferrer">
       <span className="about-document__format" aria-hidden="true">PDF</span>
       <span className="about-document__title">{title}</span>
+      {metadata && <span className="about-document__metadata">{metadata.map(item => <span key={item}>{item}</span>)}</span>}
       <span className="about-document__action">{label}</span>
     </a>
   );
@@ -33,7 +34,7 @@ export default function AboutDisclosure({ lang }: { lang: Lang }) {
         <DocumentLink title={t.license} href={`${documentsPath}/broker-license.pdf`} label={t.view} />
         <h4>{t.financialTitle}</h4>
         <div className="about-document-grid">
-          {years.map(year => <DocumentLink key={year} title={t.financial.replace("{year}", String(year))} href={`${documentsPath}/audited-financial-statements-${year}.pdf`} label={t.view} />)}
+          {years.map(year => <DocumentLink key={year} title={t.financial.replace("{year}", String(year))} href={`${documentsPath}/audited-financial-statements-${year}.pdf`} label={t.view} metadata={[t.financialYear.replace("{year}", String(year)), t.auditReport]} />)}
         </div>
         <div className="about-disclosure__card">
           <h4>{t.consolidatedTitle}</h4>
